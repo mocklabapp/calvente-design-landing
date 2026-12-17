@@ -12,7 +12,7 @@ interface Props {
 const { src, alt = '', emptyLabel, ratio, loading = 'lazy' } = Astro.props;
 ---
 <!-- A span stays valid inside links and buttons. Remote images have unknown dimensions. -->
-<span class:list={['ph', { empty: src === undefined }]} style={ratio ? `aspect-ratio:${ratio}` : undefined}>
+<span class:list={['ph', { empty: src === undefined, sized: ratio !== undefined }]} style={ratio ? `aspect-ratio:${ratio}` : undefined}>
   {src === undefined ? emptyLabel : (
     <img src={src} alt={alt} loading={loading} decoding="async" />
   )}
@@ -26,6 +26,10 @@ const { src, alt = '', emptyLabel, ratio, loading = 'lazy' } = Astro.props;
     height: 100%;
     background: var(--color-tile);
     overflow: hidden;
+  }
+  /* With a ratio the photo sizes itself; filling a stretched grid item would ignore the ratio. */
+  .sized {
+    height: auto;
   }
   .ph img {
     width: 100%;

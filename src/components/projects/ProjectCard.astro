@@ -20,7 +20,6 @@ const title = content.title ?? copy.missingText;
 <a href={childPath('projects', locale, project.id)} data-content-source={content.source}>
   <div class="n num">{pad(position)}</div>
   <ProjectPhoto src={project.images[0]?.url} emptyLabel={copy.noImages} ratio="5/6" />
-  <div class="dash">—</div>
   <div class="m">
     <span>{title}</span>
     <span>{project.year ?? copy.noDate}</span>
@@ -33,9 +32,6 @@ const title = content.title ?? copy.missingText;
     font-size: 11px;
     margin-bottom: 8px;
     font-variant-numeric: tabular-nums;
-  }
-  .dash {
-    margin-top: 8px;
   }
   .m {
     margin-top: 14px;

@@ -15,8 +15,8 @@ const { locale, copy, view } = Astro.props;
 const { project, content } = view;
 ---
 <div class="next">
-  <div class="up">{copy.nextProject}</div>
   <a href={childPath('projects', locale, project.id)}>
+    <div class="up label">{copy.nextProject}</div>
     <ProjectPhoto src={project.images[0]?.url} emptyLabel={copy.noImages} ratio="4/5" />
     <div class="up title">{content.title ?? copy.missingText}</div>
   </a>
@@ -24,28 +24,24 @@ const { project, content } = view;
 
 <style>
   .next {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
+    display: flex;
+    justify-content: flex-end;
     margin-top: 96px;
-    align-items: end;
   }
   a {
     display: block;
-    justify-self: end;
     width: 100%;
     max-width: 300px;
+  }
+  .label {
+    margin-bottom: 8px;
   }
   .title {
     margin-top: 8px;
   }
   @media (max-width: 860px) {
     .next {
-      grid-template-columns: 1fr;
-      gap: 28px;
-    }
-    a {
-      justify-self: start;
+      justify-content: flex-start;
     }
   }
 </style>
