@@ -9,17 +9,10 @@ const labels = copy[locale];
 ---
 <div class="fbar up" role="group" aria-label={labels.filterLabel}>
   <button class="chip" type="button" data-filter="all" aria-pressed="true">{labels.all}</button>
-  {filters.map(({ group, count, categories }) => (
-    <div class="grp">
-      <button class="chip" type="button" data-filter={`g-${group.id}`} aria-pressed="false">
-        <b>{group.label[locale]}</b><span class="c">{count}</span>
-      </button>
-      {categories.map(({ category, count: total }) => (
-        <button class="chip" type="button" data-filter={category.id} aria-pressed="false">
-          {category.label[locale]}<span class="c">{total}</span>
-        </button>
-      ))}
-    </div>
+  {filters.map(({ category, count }) => (
+    <button class="chip" type="button" data-filter={category.id} aria-pressed="false">
+      {category.name[locale]}<span class="c">{count}</span>
+    </button>
   ))}
   <div class="end">
     <span class="num" aria-live="polite"><span data-count>{products.length}</span> {labels.items}</span>
@@ -37,15 +30,6 @@ const labels = copy[locale];
     border-bottom: 1px solid var(--color-line);
     margin-bottom: 28px;
     letter-spacing: 0.05em;
-  }
-  .grp {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 14px;
-    align-items: center;
-  }
-  .grp b {
-    font-weight: 500;
   }
   .chip {
     padding-block: 2px;

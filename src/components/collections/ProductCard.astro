@@ -3,7 +3,8 @@ import type { Locale } from '@/i18n/locales';
 import { childPath } from '@/i18n/routes';
 import type { Product } from '@/lib/products';
 import Tile from '@/components/ui/Tile.astro';
-import { categoryOf } from './catalog';
+import { collectionOf } from './catalog';
+import ProductPicture from './ProductPicture.astro';
 
 interface Props {
   product: Product;
@@ -12,13 +13,16 @@ interface Props {
 const { product, locale } = Astro.props;
 const href = childPath('collections', locale, product.id);
 if (href === undefined) throw new Error(`[collections] No published listing for ${locale}.`);
+const cover = product.images[0]!;
 ---
-<a href={href} data-category={product.category} data-group={categoryOf(product).group}>
-  <Tile src={product.images[0]} ratio="4/5" widths={[320, 480, 640]}
-    sizes="(max-width: 520px) 50vw, (max-width: 1100px) 33vw, 25vw" />
+<a href={href} data-category={product.category}>
+  <Tile ratio="4/5">
+    <ProductPicture image={cover} alt={cover.alt[locale]}
+      sizes="(max-width: 520px) 50vw, (max-width: 1100px) 33vw, 25vw" />
+  </Tile>
   <div class="meta">
-    <b>{product.name}</b>
-    <span class="d">{product.short[locale]} · {product.sizes[0]![locale]}</span>
+    <b>{product.name[locale]}</b>
+    <span class="d">{collectionOf(product).name[locale]}</span>
   </div>
 </a>
 

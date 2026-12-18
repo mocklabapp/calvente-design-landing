@@ -4,41 +4,22 @@ import { products } from './catalog';
 import { copy } from './copy';
 import FilterBar from './FilterBar.astro';
 import ProductCard from './ProductCard.astro';
+import ProductGrid from './ProductGrid.astro';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 ---
 <div data-product-filter>
   <FilterBar locale={locale} />
-  <div class="gA">
+  <ProductGrid>
     {products.map((product) => <ProductCard product={product} locale={locale} />)}
-  </div>
+  </ProductGrid>
   <p class="empty text-muted" data-empty hidden>{copy[locale].empty}</p>
 </div>
 
 <style>
-  .gA {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 36px 14px;
-  }
   .empty {
     padding-block: 40px;
-  }
-  @media (max-width: 1100px) {
-    .gA {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 860px) {
-    .gA {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 520px) {
-    .gA {
-      gap: 28px 10px;
-    }
   }
 </style>
 
@@ -51,7 +32,7 @@ const { locale } = Astro.props;
     const empty = root.querySelector<HTMLElement>('[data-empty]');
 
     const matches = (card: HTMLElement, filter: string): boolean =>
-      filter === 'all' || filter === card.dataset.category || filter === `g-${card.dataset.group}`;
+      filter === 'all' || filter === card.dataset.category;
 
     for (const button of buttons) {
       button.addEventListener('click', () => {

@@ -1,28 +1,26 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import data from '@/data/products.json';
 import type { Locale } from '@/i18n/locales';
 import { pathFor } from '@/i18n/routes';
-import { getLocalImage } from '@/lib/images';
 import {
-  filterGroups, findProduct, nextProduct, parseCatalog, type Product, type ProductCategory,
+  filterCategories, findProduct, nextProduct, parseCatalog, type Product, type ProductCategory,
+  type ProductCollection,
 } from '@/lib/products';
 
-function imageExists(name: string): boolean {
-  try {
-    getLocalImage(name);
-    return true;
-  } catch {
-    return false;
-  }
+/** Product images are pre-optimized files under public/ (`/products/<id>/…`), served unchanged. */
+function imageExists(src: string): boolean {
+  return existsSync(join(process.cwd(), 'public', src));
 }
 
-// Validated once at build; a malformed entry, unknown category or missing image fails it.
+// Validated once at build; a malformed entry, unknown reference or missing image fails it.
 const catalog = parseCatalog(data as unknown, imageExists);
 
 /** Every published product, in catalog order. */
 export const products: readonly Product[] = catalog.products;
 
-/** Filter bar entries: only groups and categories that have products. */
-export const filters = filterGroups(catalog);
+/** Filter bar entries: only categories that have products. */
+export const filters = filterCategories(catalog);
 
 export const byId = (id: string): Product | undefined => findProduct(products, id);
 export const next = (id: string): Product | undefined => nextProduct(products, id);
@@ -31,6 +29,12 @@ export function categoryOf(product: Product): ProductCategory {
   const category = catalog.categories.find(({ id }) => id === product.category);
   if (!category) throw new Error(`[products] Product "${product.id}": unknown category.`);
   return category;
+}
+
+export function collectionOf(product: Product): ProductCollection {
+  const collection = catalog.collections.find(({ id }) => id === product.collection);
+  if (!collection) throw new Error(`[products] Product "${product.id}": unknown collection.`);
+  return collection;
 }
 
 /**

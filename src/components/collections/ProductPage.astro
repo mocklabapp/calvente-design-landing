@@ -6,6 +6,7 @@ import type { Product } from '@/lib/products';
 import { categoryOf, next } from './catalog';
 import NextPiece from './NextPiece.astro';
 import ProductDetail from './ProductDetail.astro';
+import RelatedPieces from './RelatedPieces.astro';
 
 interface Props {
   product: Product;
@@ -15,9 +16,10 @@ const { product, locale } = Astro.props;
 const following = next(product.id);
 ---
 <BaseLayout locale={locale} current="collections" alternates={childAlternates('collections', product.id)}
-  title={`${product.name} · ${categoryOf(product).label[locale]}`} description={product.description[locale]}>
+  title={`${product.name[locale]} · ${categoryOf(product).name[locale]}`} description={product.description[locale]}>
   <div class="wrap">
     <ProductDetail product={product} locale={locale} />
-    {following && following.id !== product.id && <NextPiece product={following} locale={locale} />}
+    <RelatedPieces product={product} locale={locale} />
+    {following && following.id !== product.id && <NextPiece current={product} product={following} locale={locale} />}
   </div>
 </BaseLayout>

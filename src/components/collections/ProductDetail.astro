@@ -3,7 +3,7 @@ import type { Locale } from '@/i18n/locales';
 import { pathFor } from '@/i18n/routes';
 import { ui } from '@/i18n/ui';
 import type { Product } from '@/lib/products';
-import { categoryOf } from './catalog';
+import { categoryOf, collectionOf } from './catalog';
 import { copy } from './copy';
 import ProductGallery from './ProductGallery.astro';
 
@@ -22,15 +22,15 @@ if (listing === undefined || contact === undefined) {
 <div class="pp">
   <div class="l">
     <a class="up" href={listing}>⟵ {ui[locale].nav.collections}</a>
-    <h1><small>{categoryOf(product).label[locale]}</small>{product.name}</h1>
+    <h1><small>{categoryOf(product).name[locale]}</small>{product.name[locale]}</h1>
     <div class="desc"><p>{product.description[locale]}</p></div>
     <dl class="dims">
-      <dt>{labels.dimensions}</dt>
-      <dd>{product.sizes.map((size) => <span>{size[locale]}</span>)}</dd>
-      <dt>{labels.height}</dt>
-      <dd>{product.height}</dd>
-      <dt>{labels.weight}</dt>
-      <dd>{product.weight}</dd>
+      <dt>{labels.materials}</dt>
+      <dd>{product.materials[locale].map((material) => <span>{material}</span>)}</dd>
+      {product.variants && (
+        <dt>{labels.finishes}</dt>
+        <dd>{product.variants[locale].join(' · ')}</dd>
+      )}
     </dl>
     <div class="order">
       <div class="up">{labels.madeToOrder}</div>
@@ -40,8 +40,7 @@ if (listing === undefined || contact === undefined) {
   </div>
   <div class="r">
     <div class="meta2">
-      <div>{labels.collection}:<br />{labels.brand}</div>
-      <div>{labels.reference}<br />{product.code}</div>
+      <div>{labels.collection}:<br />{collectionOf(product).name[locale]}</div>
     </div>
     <ProductGallery product={product} locale={locale} />
   </div>

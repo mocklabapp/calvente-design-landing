@@ -1,0 +1,37 @@
+---
+import type { Locale } from '@/i18n/locales';
+import type { Product } from '@/lib/products';
+import { byId } from './catalog';
+import { copy } from './copy';
+import ProductCard from './ProductCard.astro';
+import ProductGrid from './ProductGrid.astro';
+
+interface Props {
+  product: Product;
+  locale: Locale;
+}
+const { product, locale } = Astro.props;
+// parseCatalog already rejects unknown related ids, so every entry resolves.
+const pieces = product.related.map(byId).filter((piece): piece is Product => piece !== undefined);
+---
+{pieces.length > 0 && (
+  <section class="related" data-related aria-labelledby="related-title">
+    <h2 class="up" id="related-title">{copy[locale].related}</h2>
+    <ProductGrid>
+      {pieces.map((piece) => <ProductCard product={piece} locale={locale} />)}
+    </ProductGrid>
+  </section>
+)}
+
+<style>
+  .related {
+    margin-top: 96px;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-line);
+  }
+  h2 {
+    font-size: inherit;
+    font-weight: 500;
+    margin-bottom: 28px;
+  }
+</style>

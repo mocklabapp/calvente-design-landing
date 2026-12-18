@@ -1,129 +1,3441 @@
 {
-  "groups": [
-    {"id": "mob", "label": {"es": "Mobiliario", "en": "Furniture"}},
-    {"id": "ilu", "label": {"es": "Iluminación", "en": "Lighting"}}
+  "version": 1,
+  "locales": [
+    "es",
+    "en"
   ],
+  "defaultLocale": "es",
+  "imageBase": "/products",
+  "credit": {
+    "photography": "Javier Orive"
+  },
   "categories": [
-    {"id": "mesas", "group": "mob", "label": {"es": "Mesas", "en": "Tables"}},
-    {"id": "sillas", "group": "mob", "label": {"es": "Sillas", "en": "Chairs"}},
-    {"id": "almacenaje", "group": "mob", "label": {"es": "Almacenaje", "en": "Storage"}},
-    {"id": "accesorios", "group": "mob", "label": {"es": "Accesorios", "en": "Accessories"}},
-    {"id": "pie", "group": "ilu", "label": {"es": "Lámparas de pie", "en": "Floor lamps"}},
-    {"id": "techo", "group": "ilu", "label": {"es": "Lámparas de techo", "en": "Ceiling lamps"}},
-    {"id": "escritorio", "group": "ilu", "label": {"es": "Lámparas de escritorio", "en": "Desk lamps"}}
+    {
+      "id": "chairs",
+      "name": {
+        "es": "Sillas",
+        "en": "Chairs"
+      }
+    },
+    {
+      "id": "seating",
+      "name": {
+        "es": "Taburetes",
+        "en": "Stools"
+      }
+    },
+    {
+      "id": "tables",
+      "name": {
+        "es": "Mesas",
+        "en": "Tables"
+      }
+    },
+    {
+      "id": "desks",
+      "name": {
+        "es": "Escritorios",
+        "en": "Desks"
+      }
+    },
+    {
+      "id": "storage",
+      "name": {
+        "es": "Almacenaje",
+        "en": "Storage"
+      }
+    },
+    {
+      "id": "lighting",
+      "name": {
+        "es": "Iluminación",
+        "en": "Lighting"
+      }
+    },
+    {
+      "id": "accessories",
+      "name": {
+        "es": "Complementos",
+        "en": "Accessories"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "catalogo-muebles",
+      "name": {
+        "es": "Catálogo de muebles",
+        "en": "Furniture catalogue"
+      },
+      "description": {
+        "es": "Sillas, mesas, aparadores y lámparas en madera maciza.",
+        "en": "Chairs, tables, sideboards and lamps in solid wood."
+      },
+      "order": 1,
+      "products": [
+        "silla-cuerdas",
+        "lampara-mesa",
+        "mesa-patas-inclinadas",
+        "aparador",
+        "armario-sobre-bancada",
+        "mesa-vidrio",
+        "galan-noche",
+        "mesa-centro-vidrio",
+        "lampara-pie-led",
+        "lampara-pie-brazo",
+        "mesa-hormigon"
+      ]
+    },
+    {
+      "id": "playtime-motoreta",
+      "name": {
+        "es": "Playtime Motoreta",
+        "en": "Playtime Motoreta"
+      },
+      "description": {
+        "es": "Escritorio, estructuras y taburetes que combinan madera y metal.",
+        "en": "Desk, frames and stools combining wood and metal."
+      },
+      "order": 2,
+      "products": [
+        "escritorio-patas-metal",
+        "perchero-metal",
+        "columna-metal",
+        "estructura-cubo-metal",
+        "taburete-cubo"
+      ]
+    },
+    {
+      "id": "catalogo-mobiliario",
+      "name": {
+        "es": "Catálogo de mobiliario",
+        "en": "Furniture catalogue II"
+      },
+      "description": {
+        "es": "La silla de cuerdas en cuatro colores.",
+        "en": "The cord chair in four colours."
+      },
+      "order": 3,
+      "products": [
+        "silla-cuerdas-color"
+      ]
+    },
+    {
+      "id": "mobiliario",
+      "name": {
+        "es": "Mobiliario",
+        "en": "Furniture"
+      },
+      "description": {
+        "es": "Escritorios, consola, mueble bajo y cómoda sobre estructura metálica.",
+        "en": "Desks, console, low unit and chest of drawers on metal frames."
+      },
+      "order": 4,
+      "products": [
+        "escritorio-tablero-color",
+        "mesa-centro-piedra",
+        "consola",
+        "mueble-bajo",
+        "comoda"
+      ]
+    },
+    {
+      "id": "mesas-estudio",
+      "name": {
+        "es": "Mesas de estudio",
+        "en": "Study tables"
+      },
+      "description": {
+        "es": "Mesas y escritorios de roble con patas curvas.",
+        "en": "Oak tables and desks with curved legs."
+      },
+      "order": 5,
+      "products": [
+        "mesa-patas-curvas",
+        "escritorio-tablero-deslizante"
+      ]
+    }
   ],
   "products": [
     {
-      "id": "mesa-arco",
-      "code": "CD-M01",
-      "name": "Arco",
-      "category": "mesas",
-      "year": 2023,
-      "description": {"es": "Mesa de trabajo o comedor con patas curvas laminadas. El canto del tablero se rebaja para que parezca más fino de lo que es.", "en": "Work or dining table with laminated curved legs. The top edge is chamfered so it reads thinner than it is."},
-      "short": {"es": "Mesa de roble con patas curvas", "en": "Oak table with curved legs"},
-      "images": ["jo0361-001.jpg", "jo0361-016.jpg", "jo0361-028.jpg", "jo0361-037.jpg"],
-      "sizes": [{"es": "160 × 80 cm", "en": "160 × 80 cm"}, {"es": "180 × 90 cm", "en": "180 × 90 cm"}, {"es": "220 × 100 cm", "en": "220 × 100 cm"}],
-      "height": "75 cm",
-      "weight": "38 kg",
-      "elec": false
+      "id": "silla-cuerdas",
+      "slug": "silla-cuerdas",
+      "collection": "catalogo-muebles",
+      "category": "chairs",
+      "order": 1,
+      "name": {
+        "es": "Silla de cuerdas",
+        "en": "Cord chair"
+      },
+      "description": {
+        "es": "Silla de madera maciza con respaldo y asiento tejidos con cuerdas de colores. Ensambles vistos.",
+        "en": "Solid wood chair with back and seat woven from coloured cords. Exposed joinery."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Cuerda de colores"
+        ],
+        "en": [
+          "Solid wood",
+          "Coloured cord"
+        ]
+      },
+      "cover": "/products/silla-cuerdas/silla-cuerdas-01.webp",
+      "images": [
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-01.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-01-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-01-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 1",
+            "en": "Cord chair, view 1"
+          },
+          "sourceFile": "jo0122-003.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-02.webp",
+          "width": 2564,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-02-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-02-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 2",
+            "en": "Cord chair, view 2"
+          },
+          "sourceFile": "jo0122-013.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-03.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-03-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 3",
+            "en": "Cord chair, view 3"
+          },
+          "sourceFile": "jo0122-006.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-04.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-04-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-04-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 4",
+            "en": "Cord chair, view 4"
+          },
+          "sourceFile": "jo0122-010.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-05.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-05-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-05-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 5",
+            "en": "Cord chair, view 5"
+          },
+          "sourceFile": "jo0122-011.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas/silla-cuerdas-06.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-06-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas/silla-cuerdas-06-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Silla de cuerdas, vista 6",
+            "en": "Cord chair, view 6"
+          },
+          "sourceFile": "jo0122-002.jpg"
+        }
+      ],
+      "related": [
+        "silla-cuerdas-color"
+      ],
+      "variants": {
+        "es": [
+          "Natural",
+          "Oscuro"
+        ],
+        "en": [
+          "Natural",
+          "Dark"
+        ]
+      }
     },
     {
-      "id": "silla-hilo",
-      "code": "CD-S01",
-      "name": "Hilo",
-      "category": "sillas",
-      "year": 2022,
-      "description": {"es": "Silla de estructura maciza con respaldo y asiento tejidos con cordón de colores. Cada tejido es distinto.", "en": "Solid-wood chair with back and seat woven in coloured cord. Every weave is different."},
-      "short": {"es": "Silla con tejido de cordón", "en": "Chair with woven cord"},
-      "images": ["jo0285-035.jpg", "jo0285-029.jpg", "jo0285-045.jpg", "jo0285-031.jpg"],
-      "sizes": [{"es": "Asiento 45 cm", "en": "Seat 45 cm"}, {"es": "Asiento 65 cm · taburete", "en": "Seat 65 cm · stool"}, {"es": "Asiento 75 cm · barra", "en": "Seat 75 cm · bar"}],
-      "height": "92 cm",
-      "weight": "6 kg",
-      "elec": false
+      "id": "lampara-mesa",
+      "slug": "lampara-mesa",
+      "collection": "catalogo-muebles",
+      "category": "lighting",
+      "order": 2,
+      "name": {
+        "es": "Lámpara de mesa",
+        "en": "Table lamp"
+      },
+      "description": {
+        "es": "Flexo de madera con brazo inclinado y pantalla de madera. Uniones a media madera.",
+        "en": "Wooden desk lamp with angled arm and wooden shade. Half-lap joints."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza de fresno"
+        ],
+        "en": [
+          "Solid ash wood"
+        ]
+      },
+      "cover": "/products/lampara-mesa/lampara-mesa-01.webp",
+      "images": [
+        {
+          "src": "/products/lampara-mesa/lampara-mesa-01.webp",
+          "width": 3840,
+          "height": 2564,
+          "medium": {
+            "src": "/products/lampara-mesa/lampara-mesa-01-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/lampara-mesa/lampara-mesa-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Lámpara de mesa, vista 1",
+            "en": "Table lamp, view 1"
+          },
+          "sourceFile": "jo0122-015.jpg"
+        },
+        {
+          "src": "/products/lampara-mesa/lampara-mesa-02.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/lampara-mesa/lampara-mesa-02-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/lampara-mesa/lampara-mesa-02-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Lámpara de mesa, vista 2",
+            "en": "Table lamp, view 2"
+          },
+          "sourceFile": "jo0122-022.jpg"
+        },
+        {
+          "src": "/products/lampara-mesa/lampara-mesa-03.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/lampara-mesa/lampara-mesa-03-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/lampara-mesa/lampara-mesa-03-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Lámpara de mesa, vista 3",
+            "en": "Table lamp, view 3"
+          },
+          "sourceFile": "jo0122-014.jpg"
+        },
+        {
+          "src": "/products/lampara-mesa/lampara-mesa-04.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/lampara-mesa/lampara-mesa-04-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/lampara-mesa/lampara-mesa-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Lámpara de mesa, vista 4",
+            "en": "Table lamp, view 4"
+          },
+          "sourceFile": "jo0122-020.jpg"
+        },
+        {
+          "src": "/products/lampara-mesa/lampara-mesa-05.webp",
+          "width": 3840,
+          "height": 2332,
+          "medium": {
+            "src": "/products/lampara-mesa/lampara-mesa-05-1920.webp",
+            "width": 1920,
+            "height": 1166
+          },
+          "thumb": {
+            "src": "/products/lampara-mesa/lampara-mesa-05-thumb.webp",
+            "width": 800,
+            "height": 486
+          },
+          "alt": {
+            "es": "Lámpara de mesa, vista 5",
+            "en": "Table lamp, view 5"
+          },
+          "sourceFile": "jo0122-018.jpg"
+        }
+      ],
+      "related": [
+        "lampara-pie-brazo"
+      ]
     },
     {
-      "id": "mesa-aspa",
-      "code": "CD-M02",
-      "name": "Aspa",
-      "category": "mesas",
-      "year": 2021,
-      "description": {"es": "Mesa de comedor con patas inclinadas que se ensamblan al tablero a media madera, sin herrajes vistos.", "en": "Dining table with raked legs half-lapped into the top, with no visible hardware."},
-      "short": {"es": "Mesa de fresno con patas en aspa", "en": "Ash table with raked legs"},
-      "images": ["jo0122-025.jpg", "jo0122-028.jpg", "jo0122-031.jpg"],
-      "sizes": [{"es": "180 × 90 cm", "en": "180 × 90 cm"}, {"es": "200 × 100 cm", "en": "200 × 100 cm"}, {"es": "240 × 100 cm", "en": "240 × 100 cm"}],
-      "height": "75 cm",
-      "weight": "42 kg",
-      "elec": false
+      "id": "mesa-patas-inclinadas",
+      "slug": "mesa-patas-inclinadas",
+      "collection": "catalogo-muebles",
+      "category": "tables",
+      "order": 3,
+      "name": {
+        "es": "Mesa de patas inclinadas",
+        "en": "Splayed-leg table"
+      },
+      "description": {
+        "es": "Mesa de comedor de madera maciza con patas inclinadas y ensambles de cola de milano en el tablero.",
+        "en": "Solid wood dining table with splayed legs and butterfly joints in the top."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza de fresno"
+        ],
+        "en": [
+          "Solid ash wood"
+        ]
+      },
+      "cover": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-01.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-01-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 1",
+            "en": "Splayed-leg table, view 1"
+          },
+          "sourceFile": "jo0122-027.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-02.webp",
+          "width": 3840,
+          "height": 3071,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-02-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-02-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 2",
+            "en": "Splayed-leg table, view 2"
+          },
+          "sourceFile": "jo0122-024.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-03.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-03-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 3",
+            "en": "Splayed-leg table, view 3"
+          },
+          "sourceFile": "jo0122-026.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-04.webp",
+          "width": 2586,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-04-1920.webp",
+            "width": 1293,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-04-thumb.webp",
+            "width": 539,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 4",
+            "en": "Splayed-leg table, view 4"
+          },
+          "sourceFile": "jo0122-029.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-05.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-05-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-05-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 5",
+            "en": "Splayed-leg table, view 5"
+          },
+          "sourceFile": "jo0122-031.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-06.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-06-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-inclinadas/mesa-patas-inclinadas-06-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas inclinadas, vista 6",
+            "en": "Splayed-leg table, view 6"
+          },
+          "sourceFile": "jo0122-033.jpg"
+        }
+      ],
+      "related": []
     },
     {
-      "id": "aparador-linea",
-      "code": "CD-A01",
-      "name": "Línea",
-      "category": "almacenaje",
-      "year": 2021,
-      "description": {"es": "Aparador con frentes enrasados y tirador integrado en el canto. Interior con baldas regulables y cajones.", "en": "Sideboard with flush fronts and a pull cut into the edge. Adjustable shelves and drawers inside."},
-      "short": {"es": "Aparador de frentes enrasados", "en": "Flush-front sideboard"},
-      "images": ["jo0122-043.jpg", "jo0122-034.jpg", "jo0122-046.jpg"],
-      "sizes": [{"es": "160 × 45 × 75 cm", "en": "160 × 45 × 75 cm"}, {"es": "200 × 45 × 75 cm", "en": "200 × 45 × 75 cm"}, {"es": "240 × 45 × 75 cm", "en": "240 × 45 × 75 cm"}],
-      "height": "75 cm",
-      "weight": "55 kg",
-      "elec": false
+      "id": "aparador",
+      "slug": "aparador",
+      "collection": "catalogo-muebles",
+      "category": "storage",
+      "order": 4,
+      "name": {
+        "es": "Aparador",
+        "en": "Sideboard"
+      },
+      "description": {
+        "es": "Aparador bajo con cajones y puertas, cantos en madera oscura y zócalo retranqueado.",
+        "en": "Low sideboard with drawers and doors, dark wood edging and recessed plinth."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Chapa de fresno"
+        ],
+        "en": [
+          "Solid wood",
+          "Ash veneer"
+        ]
+      },
+      "cover": "/products/aparador/aparador-01.webp",
+      "images": [
+        {
+          "src": "/products/aparador/aparador-01.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/aparador/aparador-01-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/aparador/aparador-01-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Aparador, vista 1",
+            "en": "Sideboard, view 1"
+          },
+          "sourceFile": "jo0122-043.jpg"
+        },
+        {
+          "src": "/products/aparador/aparador-02.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/aparador/aparador-02-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/aparador/aparador-02-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Aparador, vista 2",
+            "en": "Sideboard, view 2"
+          },
+          "sourceFile": "jo0122-036.jpg"
+        },
+        {
+          "src": "/products/aparador/aparador-03.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/aparador/aparador-03-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/aparador/aparador-03-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Aparador, vista 3",
+            "en": "Sideboard, view 3"
+          },
+          "sourceFile": "jo0122-040.jpg"
+        },
+        {
+          "src": "/products/aparador/aparador-04.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/aparador/aparador-04-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/aparador/aparador-04-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Aparador, vista 4",
+            "en": "Sideboard, view 4"
+          },
+          "sourceFile": "jo0122-046.jpg"
+        },
+        {
+          "src": "/products/aparador/aparador-05.webp",
+          "width": 2560,
+          "height": 3840,
+          "medium": {
+            "src": "/products/aparador/aparador-05-1920.webp",
+            "width": 1280,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/aparador/aparador-05-thumb.webp",
+            "width": 533,
+            "height": 800
+          },
+          "alt": {
+            "es": "Aparador, vista 5",
+            "en": "Sideboard, view 5"
+          },
+          "sourceFile": "jo0122-047.jpg"
+        }
+      ],
+      "related": []
     },
     {
-      "id": "lampara-grua",
-      "code": "CD-L01",
-      "name": "Grúa",
-      "category": "pie",
-      "year": 2022,
-      "description": {"es": "Lámpara de pie con brazo de madera que pivota sobre el mástil. Pantalla de tela en tambor.", "en": "Floor lamp with a wooden arm that pivots on the mast. Fabric drum shade."},
-      "short": {"es": "Lámpara de pie con brazo pivotante", "en": "Floor lamp with pivoting arm"},
-      "images": ["jo0122-097.jpg", "jo0122-094.jpg", "jo0122-103.jpg", "jo0122-100.jpg"],
-      "sizes": [{"es": "Altura 150 cm", "en": "Height 150 cm"}, {"es": "Altura 170 cm", "en": "Height 170 cm"}, {"es": "Altura 190 cm", "en": "Height 190 cm"}],
-      "height": "150–190 cm",
-      "weight": "7 kg",
-      "elec": true
-    },
-    {
-      "id": "galan-percha",
-      "code": "CD-X01",
-      "name": "Percha",
-      "category": "accesorios",
-      "year": 2022,
-      "description": {"es": "Galán de noche con bandeja inferior y bastidor de madera maciza. Se puede encargar en dos maderas combinadas.", "en": "Valet stand with lower tray and solid-wood frame. Available in two combined woods."},
-      "short": {"es": "Galán de noche", "en": "Valet stand"},
-      "images": ["jo0122-082.jpg", "jo0122-079.jpg", "jo0122-073.jpg"],
-      "sizes": [{"es": "Altura 110 cm", "en": "Height 110 cm"}, {"es": "Altura 130 cm", "en": "Height 130 cm"}, {"es": "Altura 150 cm", "en": "Height 150 cm"}],
-      "height": "110–150 cm",
-      "weight": "5 kg",
-      "elec": false
+      "id": "armario-sobre-bancada",
+      "slug": "armario-sobre-bancada",
+      "collection": "catalogo-muebles",
+      "category": "storage",
+      "order": 5,
+      "name": {
+        "es": "Armario sobre bancada",
+        "en": "Cabinet on stand"
+      },
+      "description": {
+        "es": "Armario de dos puertas apoyado sobre una bancada de madera maciza. Interior con estantes de vidrio.",
+        "en": "Two-door cabinet resting on a solid wood stand. Interior with glass shelves."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Vidrio"
+        ],
+        "en": [
+          "Solid wood",
+          "Glass"
+        ]
+      },
+      "cover": "/products/armario-sobre-bancada/armario-sobre-bancada-01.webp",
+      "images": [
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-01.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-01-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-01-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 1",
+            "en": "Cabinet on stand, view 1"
+          },
+          "sourceFile": "jo0122-057.jpg"
+        },
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-02.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-02-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-02-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 2",
+            "en": "Cabinet on stand, view 2"
+          },
+          "sourceFile": "jo0122-052.jpg"
+        },
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-03.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-03-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 3",
+            "en": "Cabinet on stand, view 3"
+          },
+          "sourceFile": "jo0122-054.jpg"
+        },
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-04.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-04-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-04-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 4",
+            "en": "Cabinet on stand, view 4"
+          },
+          "sourceFile": "jo0122-060.jpg"
+        },
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-05.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-05-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-05-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 5",
+            "en": "Cabinet on stand, view 5"
+          },
+          "sourceFile": "jo0122-063.jpg"
+        },
+        {
+          "src": "/products/armario-sobre-bancada/armario-sobre-bancada-06.webp",
+          "width": 3840,
+          "height": 1894,
+          "medium": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-06-1920.webp",
+            "width": 1920,
+            "height": 947
+          },
+          "thumb": {
+            "src": "/products/armario-sobre-bancada/armario-sobre-bancada-06-thumb.webp",
+            "width": 800,
+            "height": 395
+          },
+          "alt": {
+            "es": "Armario sobre bancada, vista 6",
+            "en": "Cabinet on stand, view 6"
+          },
+          "sourceFile": "jo0122-061.jpg"
+        }
+      ],
+      "related": []
     },
     {
       "id": "mesa-vidrio",
-      "code": "CD-M03",
-      "name": "Lámina",
-      "category": "mesas",
-      "year": 2020,
-      "description": {"es": "Mesa baja de tablero macizo apoyado sobre dos piezas de vidrio templado. La madera parece flotar.", "en": "Coffee table with a solid top resting on two tempered-glass pieces. The wood seems to float."},
-      "short": {"es": "Mesa baja sobre vidrio", "en": "Coffee table on glass"},
-      "images": ["jo0122-085.jpg", "jo0122-088.jpg"],
-      "sizes": [{"es": "100 × 50 cm", "en": "100 × 50 cm"}, {"es": "120 × 60 cm", "en": "120 × 60 cm"}, {"es": "140 × 70 cm", "en": "140 × 70 cm"}],
-      "height": "38 cm",
-      "weight": "24 kg",
-      "elec": false
+      "slug": "mesa-vidrio",
+      "collection": "catalogo-muebles",
+      "category": "tables",
+      "order": 6,
+      "name": {
+        "es": "Mesa de vidrio",
+        "en": "Glass-top table"
+      },
+      "description": {
+        "es": "Mesa con estructura de madera maciza y tablero de vidrio que deja ver los ensambles.",
+        "en": "Table with a solid wood frame and glass top that shows the joinery."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Vidrio"
+        ],
+        "en": [
+          "Solid wood",
+          "Glass"
+        ]
+      },
+      "cover": "/products/mesa-vidrio/mesa-vidrio-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-vidrio/mesa-vidrio-01.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-01-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-01-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Mesa de vidrio, vista 1",
+            "en": "Glass-top table, view 1"
+          },
+          "sourceFile": "jo0122-066.jpg"
+        },
+        {
+          "src": "/products/mesa-vidrio/mesa-vidrio-02.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-02-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-02-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de vidrio, vista 2",
+            "en": "Glass-top table, view 2"
+          },
+          "sourceFile": "jo0122-064.jpg"
+        },
+        {
+          "src": "/products/mesa-vidrio/mesa-vidrio-03.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-03-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-03-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de vidrio, vista 3",
+            "en": "Glass-top table, view 3"
+          },
+          "sourceFile": "jo0122-068.jpg"
+        },
+        {
+          "src": "/products/mesa-vidrio/mesa-vidrio-04.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-04-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-04-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de vidrio, vista 4",
+            "en": "Glass-top table, view 4"
+          },
+          "sourceFile": "jo0122-070.jpg"
+        },
+        {
+          "src": "/products/mesa-vidrio/mesa-vidrio-05.webp",
+          "width": 3840,
+          "height": 1755,
+          "medium": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-05-1920.webp",
+            "width": 1920,
+            "height": 878
+          },
+          "thumb": {
+            "src": "/products/mesa-vidrio/mesa-vidrio-05-thumb.webp",
+            "width": 800,
+            "height": 366
+          },
+          "alt": {
+            "es": "Mesa de vidrio, vista 5",
+            "en": "Glass-top table, view 5"
+          },
+          "sourceFile": "jo0122-067.jpg"
+        }
+      ],
+      "related": []
     },
     {
-      "id": "armario-mesa",
-      "code": "CD-A02",
-      "name": "Caja",
-      "category": "almacenaje",
-      "year": 2020,
-      "description": {"es": "Armario de dos puertas sobre bastidor abierto que hace de mesa auxiliar o entrada.", "en": "Two-door cabinet on an open frame that works as a side table or entrance piece."},
-      "short": {"es": "Armario sobre bastidor", "en": "Cabinet on frame"},
-      "images": ["jo0122-052.jpg", "jo0122-055.jpg"],
-      "sizes": [{"es": "120 × 40 cm", "en": "120 × 40 cm"}, {"es": "140 × 40 cm", "en": "140 × 40 cm"}, {"es": "160 × 45 cm", "en": "160 × 45 cm"}],
-      "height": "150 cm",
-      "weight": "48 kg",
-      "elec": false
+      "id": "galan-noche",
+      "slug": "galan-noche",
+      "collection": "catalogo-muebles",
+      "category": "accessories",
+      "order": 7,
+      "name": {
+        "es": "Galán de noche",
+        "en": "Valet stand"
+      },
+      "description": {
+        "es": "Galán de noche de líneas verticales con base de madera, en varias alturas y acabados.",
+        "en": "Vertical valet stand with a wooden base, in several heights and finishes."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza"
+        ],
+        "en": [
+          "Solid wood"
+        ]
+      },
+      "cover": "/products/galan-noche/galan-noche-01.webp",
+      "images": [
+        {
+          "src": "/products/galan-noche/galan-noche-01.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/galan-noche/galan-noche-01-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/galan-noche/galan-noche-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Galán de noche, vista 1",
+            "en": "Valet stand, view 1"
+          },
+          "sourceFile": "jo0122-073.jpg"
+        },
+        {
+          "src": "/products/galan-noche/galan-noche-02.webp",
+          "width": 1931,
+          "height": 3840,
+          "medium": {
+            "src": "/products/galan-noche/galan-noche-02-1920.webp",
+            "width": 966,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/galan-noche/galan-noche-02-thumb.webp",
+            "width": 402,
+            "height": 800
+          },
+          "alt": {
+            "es": "Galán de noche, vista 2",
+            "en": "Valet stand, view 2"
+          },
+          "sourceFile": "jo0122-080.jpg"
+        },
+        {
+          "src": "/products/galan-noche/galan-noche-03.webp",
+          "width": 1958,
+          "height": 3840,
+          "medium": {
+            "src": "/products/galan-noche/galan-noche-03-1920.webp",
+            "width": 979,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/galan-noche/galan-noche-03-thumb.webp",
+            "width": 408,
+            "height": 800
+          },
+          "alt": {
+            "es": "Galán de noche, vista 3",
+            "en": "Valet stand, view 3"
+          },
+          "sourceFile": "jo0122-081.jpg"
+        },
+        {
+          "src": "/products/galan-noche/galan-noche-04.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/galan-noche/galan-noche-04-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/galan-noche/galan-noche-04-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Galán de noche, vista 4",
+            "en": "Valet stand, view 4"
+          },
+          "sourceFile": "jo0122-077.jpg"
+        },
+        {
+          "src": "/products/galan-noche/galan-noche-05.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/galan-noche/galan-noche-05-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/galan-noche/galan-noche-05-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Galán de noche, vista 5",
+            "en": "Valet stand, view 5"
+          },
+          "sourceFile": "jo0122-078.jpg"
+        }
+      ],
+      "related": [],
+      "variants": {
+        "es": [
+          "Nogal",
+          "Fresno"
+        ],
+        "en": [
+          "Walnut",
+          "Ash"
+        ]
+      }
+    },
+    {
+      "id": "mesa-centro-vidrio",
+      "slug": "mesa-centro-vidrio",
+      "collection": "catalogo-muebles",
+      "category": "tables",
+      "order": 8,
+      "name": {
+        "es": "Mesa de centro de madera y vidrio",
+        "en": "Wood and glass coffee table"
+      },
+      "description": {
+        "es": "Mesa baja con tablero de madera maciza que se desplaza sobre una estructura de vidrio.",
+        "en": "Low table with a solid wood top offset over a glass structure."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Vidrio"
+        ],
+        "en": [
+          "Solid wood",
+          "Glass"
+        ]
+      },
+      "cover": "/products/mesa-centro-vidrio/mesa-centro-vidrio-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-01.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-01-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-01-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro de madera y vidrio, vista 1",
+            "en": "Wood and glass coffee table, view 1"
+          },
+          "sourceFile": "jo0122-085.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-02.webp",
+          "width": 3840,
+          "height": 3839,
+          "medium": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-02-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-02-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro de madera y vidrio, vista 2",
+            "en": "Wood and glass coffee table, view 2"
+          },
+          "sourceFile": "jo0122-083.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-03.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-03-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-03-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro de madera y vidrio, vista 3",
+            "en": "Wood and glass coffee table, view 3"
+          },
+          "sourceFile": "jo0122-084.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-04.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-04-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-04-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro de madera y vidrio, vista 4",
+            "en": "Wood and glass coffee table, view 4"
+          },
+          "sourceFile": "jo0122-087.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-05.webp",
+          "width": 3840,
+          "height": 1580,
+          "medium": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-05-1920.webp",
+            "width": 1920,
+            "height": 790
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-vidrio/mesa-centro-vidrio-05-thumb.webp",
+            "width": 800,
+            "height": 329
+          },
+          "alt": {
+            "es": "Mesa de centro de madera y vidrio, vista 5",
+            "en": "Wood and glass coffee table, view 5"
+          },
+          "sourceFile": "jo0122-089.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "lampara-pie-led",
+      "slug": "lampara-pie-led",
+      "collection": "catalogo-muebles",
+      "category": "lighting",
+      "order": 9,
+      "name": {
+        "es": "Lámpara de pie con LED",
+        "en": "Floor lamp with LED"
+      },
+      "description": {
+        "es": "Lámpara de pie de madera con pantalla de tambor y tira de luz integrada en el poste.",
+        "en": "Wooden floor lamp with drum shade and a light strip set into the post."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Pantalla de chapa de madera"
+        ],
+        "en": [
+          "Solid wood",
+          "Wood veneer shade"
+        ]
+      },
+      "cover": "/products/lampara-pie-led/lampara-pie-led-01.webp",
+      "images": [
+        {
+          "src": "/products/lampara-pie-led/lampara-pie-led-01.webp",
+          "width": 3840,
+          "height": 3071,
+          "medium": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-01-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-01-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Lámpara de pie con LED, vista 1",
+            "en": "Floor lamp with LED, view 1"
+          },
+          "sourceFile": "jo0122-097.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-led/lampara-pie-led-02.webp",
+          "width": 3839,
+          "height": 3840,
+          "medium": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-02-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-02-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Lámpara de pie con LED, vista 2",
+            "en": "Floor lamp with LED, view 2"
+          },
+          "sourceFile": "jo0122-093.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-led/lampara-pie-led-03.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-03-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-03-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Lámpara de pie con LED, vista 3",
+            "en": "Floor lamp with LED, view 3"
+          },
+          "sourceFile": "jo0122-101.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-led/lampara-pie-led-04.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-04-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-04-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Lámpara de pie con LED, vista 4",
+            "en": "Floor lamp with LED, view 4"
+          },
+          "sourceFile": "jo0122-100.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-led/lampara-pie-led-05.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-05-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-led/lampara-pie-led-05-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Lámpara de pie con LED, vista 5",
+            "en": "Floor lamp with LED, view 5"
+          },
+          "sourceFile": "jo0122-102.jpg"
+        }
+      ],
+      "related": [
+        "lampara-pie-brazo"
+      ]
+    },
+    {
+      "id": "lampara-pie-brazo",
+      "slug": "lampara-pie-brazo",
+      "collection": "catalogo-muebles",
+      "category": "lighting",
+      "order": 10,
+      "name": {
+        "es": "Lámpara de pie de brazo",
+        "en": "Arm floor lamp"
+      },
+      "description": {
+        "es": "Familia de lámparas de pie de brazo largo y base de madera, con pantallas de tejido.",
+        "en": "Family of long-arm floor lamps with wooden base and fabric shades."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Pantalla textil"
+        ],
+        "en": [
+          "Solid wood",
+          "Fabric shade"
+        ]
+      },
+      "cover": "/products/lampara-pie-brazo/lampara-pie-brazo-01.webp",
+      "images": [
+        {
+          "src": "/products/lampara-pie-brazo/lampara-pie-brazo-01.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-01-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-01-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Lámpara de pie de brazo, vista 1",
+            "en": "Arm floor lamp, view 1"
+          },
+          "sourceFile": "jo0122-105.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-brazo/lampara-pie-brazo-02.webp",
+          "width": 3840,
+          "height": 3784,
+          "medium": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-02-1920.webp",
+            "width": 1920,
+            "height": 1892
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-02-thumb.webp",
+            "width": 800,
+            "height": 788
+          },
+          "alt": {
+            "es": "Lámpara de pie de brazo, vista 2",
+            "en": "Arm floor lamp, view 2"
+          },
+          "sourceFile": "jo0122-107.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-brazo/lampara-pie-brazo-03.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-03-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-03-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Lámpara de pie de brazo, vista 3",
+            "en": "Arm floor lamp, view 3"
+          },
+          "sourceFile": "jo0122-109.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-brazo/lampara-pie-brazo-04.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-04-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-04-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Lámpara de pie de brazo, vista 4",
+            "en": "Arm floor lamp, view 4"
+          },
+          "sourceFile": "jo0122-108.jpg"
+        },
+        {
+          "src": "/products/lampara-pie-brazo/lampara-pie-brazo-05.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-05-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/lampara-pie-brazo/lampara-pie-brazo-05-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Lámpara de pie de brazo, vista 5",
+            "en": "Arm floor lamp, view 5"
+          },
+          "sourceFile": "jo0122-103.jpg"
+        }
+      ],
+      "related": [
+        "lampara-pie-led",
+        "lampara-mesa"
+      ]
+    },
+    {
+      "id": "mesa-hormigon",
+      "slug": "mesa-hormigon",
+      "collection": "catalogo-muebles",
+      "category": "tables",
+      "order": 11,
+      "name": {
+        "es": "Mesa de hormigón y madera",
+        "en": "Concrete and wood table"
+      },
+      "description": {
+        "es": "Tablero de madera maciza sobre dos bloques de hormigón, con un extremo en voladizo.",
+        "en": "Solid wood top on two concrete blocks, with one cantilevered end."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza",
+          "Hormigón"
+        ],
+        "en": [
+          "Solid wood",
+          "Concrete"
+        ]
+      },
+      "cover": "/products/mesa-hormigon/mesa-hormigon-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-01.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-01-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 1",
+            "en": "Concrete and wood table, view 1"
+          },
+          "sourceFile": "jo0122-113.jpg"
+        },
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-02.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-02-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-02-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 2",
+            "en": "Concrete and wood table, view 2"
+          },
+          "sourceFile": "jo0122-115.jpg"
+        },
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-03.webp",
+          "width": 3840,
+          "height": 1661,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-03-1920.webp",
+            "width": 1920,
+            "height": 830
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-03-thumb.webp",
+            "width": 800,
+            "height": 346
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 3",
+            "en": "Concrete and wood table, view 3"
+          },
+          "sourceFile": "jo0122-112.jpg"
+        },
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-04.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-04-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-04-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 4",
+            "en": "Concrete and wood table, view 4"
+          },
+          "sourceFile": "jo0122-117.jpg"
+        },
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-05.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-05-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-05-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 5",
+            "en": "Concrete and wood table, view 5"
+          },
+          "sourceFile": "jo0122-116.jpg"
+        },
+        {
+          "src": "/products/mesa-hormigon/mesa-hormigon-06.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-06-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/mesa-hormigon/mesa-hormigon-06-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de hormigón y madera, vista 6",
+            "en": "Concrete and wood table, view 6"
+          },
+          "sourceFile": "jo0122-118.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "escritorio-patas-metal",
+      "slug": "escritorio-patas-metal",
+      "collection": "playtime-motoreta",
+      "category": "desks",
+      "order": 12,
+      "name": {
+        "es": "Escritorio con patas de metal",
+        "en": "Desk with metal legs"
+      },
+      "description": {
+        "es": "Escritorio de madera con cajones integrados en el tablero y patas de varilla de acero en V.",
+        "en": "Wooden desk with drawers built into the top and V-shaped steel rod legs."
+      },
+      "materials": {
+        "es": [
+          "Madera",
+          "Acero"
+        ],
+        "en": [
+          "Wood",
+          "Steel"
+        ]
+      },
+      "cover": "/products/escritorio-patas-metal/escritorio-patas-metal-01.webp",
+      "images": [
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-01.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-01-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-01-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 1",
+            "en": "Desk with metal legs, view 1"
+          },
+          "sourceFile": "jo0178-016.jpg"
+        },
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-02.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-02-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-02-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 2",
+            "en": "Desk with metal legs, view 2"
+          },
+          "sourceFile": "jo0178-005.jpg"
+        },
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-03.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-03-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-03-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 3",
+            "en": "Desk with metal legs, view 3"
+          },
+          "sourceFile": "jo0178-004.jpg"
+        },
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-04.webp",
+          "width": 3840,
+          "height": 2564,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-04-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 4",
+            "en": "Desk with metal legs, view 4"
+          },
+          "sourceFile": "jo0178-010.jpg"
+        },
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-05.webp",
+          "width": 3840,
+          "height": 2564,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-05-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-05-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 5",
+            "en": "Desk with metal legs, view 5"
+          },
+          "sourceFile": "jo0178-009.jpg"
+        },
+        {
+          "src": "/products/escritorio-patas-metal/escritorio-patas-metal-06.webp",
+          "width": 3839,
+          "height": 3840,
+          "medium": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-06-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/escritorio-patas-metal/escritorio-patas-metal-06-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Escritorio con patas de metal, vista 6",
+            "en": "Desk with metal legs, view 6"
+          },
+          "sourceFile": "jo0178-015.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "perchero-metal",
+      "slug": "perchero-metal",
+      "collection": "playtime-motoreta",
+      "category": "storage",
+      "order": 13,
+      "name": {
+        "es": "Perchero de metal",
+        "en": "Metal clothes rack"
+      },
+      "description": {
+        "es": "Estructura alta de perfil metálico con barra superior y banco de madera en la base.",
+        "en": "Tall metal profile frame with top rail and a wooden bench shelf at the base."
+      },
+      "materials": {
+        "es": [
+          "Acero con acabado cobrizo",
+          "Madera"
+        ],
+        "en": [
+          "Copper-finish steel",
+          "Wood"
+        ]
+      },
+      "cover": "/products/perchero-metal/perchero-metal-01.webp",
+      "images": [
+        {
+          "src": "/products/perchero-metal/perchero-metal-01.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/perchero-metal/perchero-metal-01-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/perchero-metal/perchero-metal-01-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Perchero de metal, vista 1",
+            "en": "Metal clothes rack, view 1"
+          },
+          "sourceFile": "jo0178-029.jpg"
+        },
+        {
+          "src": "/products/perchero-metal/perchero-metal-02.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/perchero-metal/perchero-metal-02-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/perchero-metal/perchero-metal-02-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Perchero de metal, vista 2",
+            "en": "Metal clothes rack, view 2"
+          },
+          "sourceFile": "jo0178-028.jpg"
+        },
+        {
+          "src": "/products/perchero-metal/perchero-metal-03.webp",
+          "width": 3840,
+          "height": 2564,
+          "medium": {
+            "src": "/products/perchero-metal/perchero-metal-03-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/perchero-metal/perchero-metal-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Perchero de metal, vista 3",
+            "en": "Metal clothes rack, view 3"
+          },
+          "sourceFile": "jo0178-017.jpg"
+        }
+      ],
+      "related": [
+        "columna-metal",
+        "estructura-cubo-metal"
+      ]
+    },
+    {
+      "id": "columna-metal",
+      "slug": "columna-metal",
+      "collection": "playtime-motoreta",
+      "category": "storage",
+      "order": 14,
+      "name": {
+        "es": "Columna de metal",
+        "en": "Metal column"
+      },
+      "description": {
+        "es": "Estructura estrecha y alta de perfil metálico, con o sin balda de madera. Sirve de expositor.",
+        "en": "Tall narrow metal profile frame, with or without a wooden shelf, for display."
+      },
+      "materials": {
+        "es": [
+          "Acero con acabado cobrizo",
+          "Madera"
+        ],
+        "en": [
+          "Copper-finish steel",
+          "Wood"
+        ]
+      },
+      "cover": "/products/columna-metal/columna-metal-01.webp",
+      "images": [
+        {
+          "src": "/products/columna-metal/columna-metal-01.webp",
+          "width": 3839,
+          "height": 3840,
+          "medium": {
+            "src": "/products/columna-metal/columna-metal-01-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/columna-metal/columna-metal-01-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Columna de metal, vista 1",
+            "en": "Metal column, view 1"
+          },
+          "sourceFile": "jo0178-021.jpg"
+        },
+        {
+          "src": "/products/columna-metal/columna-metal-02.webp",
+          "width": 3840,
+          "height": 1911,
+          "medium": {
+            "src": "/products/columna-metal/columna-metal-02-1920.webp",
+            "width": 1920,
+            "height": 955
+          },
+          "thumb": {
+            "src": "/products/columna-metal/columna-metal-02-thumb.webp",
+            "width": 800,
+            "height": 398
+          },
+          "alt": {
+            "es": "Columna de metal, vista 2",
+            "en": "Metal column, view 2"
+          },
+          "sourceFile": "jo0178-022.jpg"
+        },
+        {
+          "src": "/products/columna-metal/columna-metal-03.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/columna-metal/columna-metal-03-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/columna-metal/columna-metal-03-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Columna de metal, vista 3",
+            "en": "Metal column, view 3"
+          },
+          "sourceFile": "jo0178-019.jpg"
+        },
+        {
+          "src": "/products/columna-metal/columna-metal-04.webp",
+          "width": 3840,
+          "height": 2564,
+          "medium": {
+            "src": "/products/columna-metal/columna-metal-04-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/columna-metal/columna-metal-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Columna de metal, vista 4",
+            "en": "Metal column, view 4"
+          },
+          "sourceFile": "jo0178-018.jpg"
+        }
+      ],
+      "related": [
+        "perchero-metal",
+        "estructura-cubo-metal"
+      ]
+    },
+    {
+      "id": "estructura-cubo-metal",
+      "slug": "estructura-cubo-metal",
+      "collection": "playtime-motoreta",
+      "category": "storage",
+      "order": 15,
+      "name": {
+        "es": "Estructura cubo de metal",
+        "en": "Metal box frame"
+      },
+      "description": {
+        "es": "Estructura de perfil metálico en forma de caja con balda de madera. Sirve de estantería o mesa auxiliar.",
+        "en": "Box-shaped metal profile frame with a wooden shelf, for shelving or as a side table."
+      },
+      "materials": {
+        "es": [
+          "Acero con acabado cobrizo",
+          "Madera"
+        ],
+        "en": [
+          "Copper-finish steel",
+          "Wood"
+        ]
+      },
+      "cover": "/products/estructura-cubo-metal/estructura-cubo-metal-01.webp",
+      "images": [
+        {
+          "src": "/products/estructura-cubo-metal/estructura-cubo-metal-01.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-01-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Estructura cubo de metal, vista 1",
+            "en": "Metal box frame, view 1"
+          },
+          "sourceFile": "jo0178-031.jpg"
+        },
+        {
+          "src": "/products/estructura-cubo-metal/estructura-cubo-metal-02.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-02-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-02-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Estructura cubo de metal, vista 2",
+            "en": "Metal box frame, view 2"
+          },
+          "sourceFile": "jo0178-030.jpg"
+        },
+        {
+          "src": "/products/estructura-cubo-metal/estructura-cubo-metal-03.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-03-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Estructura cubo de metal, vista 3",
+            "en": "Metal box frame, view 3"
+          },
+          "sourceFile": "jo0178-020.jpg"
+        },
+        {
+          "src": "/products/estructura-cubo-metal/estructura-cubo-metal-04.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-04-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/estructura-cubo-metal/estructura-cubo-metal-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Estructura cubo de metal, vista 4",
+            "en": "Metal box frame, view 4"
+          },
+          "sourceFile": "jo0178-032.jpg"
+        }
+      ],
+      "related": [
+        "perchero-metal",
+        "columna-metal"
+      ]
+    },
+    {
+      "id": "taburete-cubo",
+      "slug": "taburete-cubo",
+      "collection": "playtime-motoreta",
+      "category": "seating",
+      "order": 16,
+      "name": {
+        "es": "Taburete cubo",
+        "en": "Cube stool"
+      },
+      "description": {
+        "es": "Taburete o mesa auxiliar de acero con asiento de madera. Apilable.",
+        "en": "Steel stool or side table with a wooden seat. Stackable."
+      },
+      "materials": {
+        "es": [
+          "Acero",
+          "Madera"
+        ],
+        "en": [
+          "Steel",
+          "Wood"
+        ]
+      },
+      "cover": "/products/taburete-cubo/taburete-cubo-01.webp",
+      "images": [
+        {
+          "src": "/products/taburete-cubo/taburete-cubo-01.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/taburete-cubo/taburete-cubo-01-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/taburete-cubo/taburete-cubo-01-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Taburete cubo, vista 1",
+            "en": "Cube stool, view 1"
+          },
+          "sourceFile": "jo0178-024.jpg"
+        },
+        {
+          "src": "/products/taburete-cubo/taburete-cubo-02.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/taburete-cubo/taburete-cubo-02-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/taburete-cubo/taburete-cubo-02-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Taburete cubo, vista 2",
+            "en": "Cube stool, view 2"
+          },
+          "sourceFile": "jo0178-025.jpg"
+        },
+        {
+          "src": "/products/taburete-cubo/taburete-cubo-03.webp",
+          "width": 2563,
+          "height": 3840,
+          "medium": {
+            "src": "/products/taburete-cubo/taburete-cubo-03-1920.webp",
+            "width": 1282,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/taburete-cubo/taburete-cubo-03-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Taburete cubo, vista 3",
+            "en": "Cube stool, view 3"
+          },
+          "sourceFile": "jo0178-026.jpg"
+        },
+        {
+          "src": "/products/taburete-cubo/taburete-cubo-04.webp",
+          "width": 3840,
+          "height": 1665,
+          "medium": {
+            "src": "/products/taburete-cubo/taburete-cubo-04-1920.webp",
+            "width": 1920,
+            "height": 833
+          },
+          "thumb": {
+            "src": "/products/taburete-cubo/taburete-cubo-04-thumb.webp",
+            "width": 800,
+            "height": 347
+          },
+          "alt": {
+            "es": "Taburete cubo, vista 4",
+            "en": "Cube stool, view 4"
+          },
+          "sourceFile": "jo0178-023.jpg"
+        },
+        {
+          "src": "/products/taburete-cubo/taburete-cubo-05.webp",
+          "width": 3840,
+          "height": 2563,
+          "medium": {
+            "src": "/products/taburete-cubo/taburete-cubo-05-1920.webp",
+            "width": 1920,
+            "height": 1282
+          },
+          "thumb": {
+            "src": "/products/taburete-cubo/taburete-cubo-05-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Taburete cubo, vista 5",
+            "en": "Cube stool, view 5"
+          },
+          "sourceFile": "jo0178-033.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "silla-cuerdas-color",
+      "slug": "silla-cuerdas-color",
+      "collection": "catalogo-mobiliario",
+      "category": "chairs",
+      "order": 17,
+      "name": {
+        "es": "Silla de cuerdas en color",
+        "en": "Coloured cord chair"
+      },
+      "description": {
+        "es": "La silla de cuerdas con estructura teñida en rojo, azul, amarillo o verde.",
+        "en": "The cord chair with a frame stained red, blue, yellow or green."
+      },
+      "materials": {
+        "es": [
+          "Madera maciza teñida",
+          "Cuerda de colores"
+        ],
+        "en": [
+          "Stained solid wood",
+          "Coloured cord"
+        ]
+      },
+      "cover": "/products/silla-cuerdas-color/silla-cuerdas-color-01.webp",
+      "images": [
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-01.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 1",
+            "en": "Coloured cord chair, view 1"
+          },
+          "sourceFile": "jo0285-010.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-02.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-02-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-02-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 2",
+            "en": "Coloured cord chair, view 2"
+          },
+          "sourceFile": "jo0285-014.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-03.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-03-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-03-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 3",
+            "en": "Coloured cord chair, view 3"
+          },
+          "sourceFile": "jo0285-035.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-04.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-04-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-04-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 4",
+            "en": "Coloured cord chair, view 4"
+          },
+          "sourceFile": "jo0285-029.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-05.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-05-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-05-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 5",
+            "en": "Coloured cord chair, view 5"
+          },
+          "sourceFile": "jo0285-041.jpg"
+        },
+        {
+          "src": "/products/silla-cuerdas-color/silla-cuerdas-color-06.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-06-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/silla-cuerdas-color/silla-cuerdas-color-06-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Silla de cuerdas en color, vista 6",
+            "en": "Coloured cord chair, view 6"
+          },
+          "sourceFile": "jo0285-045.jpg"
+        }
+      ],
+      "related": [
+        "silla-cuerdas"
+      ],
+      "variants": {
+        "es": [
+          "Rojo",
+          "Azul",
+          "Amarillo",
+          "Verde"
+        ],
+        "en": [
+          "Red",
+          "Blue",
+          "Yellow",
+          "Green"
+        ]
+      }
+    },
+    {
+      "id": "escritorio-tablero-color",
+      "slug": "escritorio-tablero-color",
+      "collection": "mobiliario",
+      "category": "desks",
+      "order": 18,
+      "name": {
+        "es": "Escritorio con tablero de color",
+        "en": "Desk with coloured top"
+      },
+      "description": {
+        "es": "Escritorio de contrachapado con cajón, hueco abierto y tablero intercambiable en color, sobre patas metálicas.",
+        "en": "Plywood desk with drawer, open cubby and interchangeable coloured top, on metal legs."
+      },
+      "materials": {
+        "es": [
+          "Contrachapado",
+          "Acero"
+        ],
+        "en": [
+          "Plywood",
+          "Steel"
+        ]
+      },
+      "cover": "/products/escritorio-tablero-color/escritorio-tablero-color-01.webp",
+      "images": [
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-01.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 1",
+            "en": "Desk with coloured top, view 1"
+          },
+          "sourceFile": "jo0331-009.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-02.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-02-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-02-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 2",
+            "en": "Desk with coloured top, view 2"
+          },
+          "sourceFile": "jo0331-013.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-03.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-03-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 3",
+            "en": "Desk with coloured top, view 3"
+          },
+          "sourceFile": "jo0331-001.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-04.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-04-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 4",
+            "en": "Desk with coloured top, view 4"
+          },
+          "sourceFile": "jo0331-006.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-05.webp",
+          "width": 2880,
+          "height": 3840,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-05-1920.webp",
+            "width": 1440,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-05-thumb.webp",
+            "width": 600,
+            "height": 800
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 5",
+            "en": "Desk with coloured top, view 5"
+          },
+          "sourceFile": "jo0331-019.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-color/escritorio-tablero-color-06.webp",
+          "width": 3840,
+          "height": 2582,
+          "medium": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-06-1920.webp",
+            "width": 1920,
+            "height": 1291
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-color/escritorio-tablero-color-06-thumb.webp",
+            "width": 800,
+            "height": 538
+          },
+          "alt": {
+            "es": "Escritorio con tablero de color, vista 6",
+            "en": "Desk with coloured top, view 6"
+          },
+          "sourceFile": "jo0331-017.jpg"
+        }
+      ],
+      "related": [],
+      "variants": {
+        "es": [
+          "Amarillo",
+          "Verde",
+          "Blanco"
+        ],
+        "en": [
+          "Yellow",
+          "Green",
+          "White"
+        ]
+      }
+    },
+    {
+      "id": "mesa-centro-piedra",
+      "slug": "mesa-centro-piedra",
+      "collection": "mobiliario",
+      "category": "tables",
+      "order": 19,
+      "name": {
+        "es": "Mesa de centro con sobre de piedra",
+        "en": "Stone-top coffee table"
+      },
+      "description": {
+        "es": "Mesa de centro de nogal con sobre de piedra natural, hueco lateral y estructura de acero negro.",
+        "en": "Walnut coffee table with natural stone top, side cubby and black steel frame."
+      },
+      "materials": {
+        "es": [
+          "Nogal",
+          "Piedra natural",
+          "Acero"
+        ],
+        "en": [
+          "Walnut",
+          "Natural stone",
+          "Steel"
+        ]
+      },
+      "cover": "/products/mesa-centro-piedra/mesa-centro-piedra-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-centro-piedra/mesa-centro-piedra-01.webp",
+          "width": 3840,
+          "height": 2156,
+          "medium": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-01-1920.webp",
+            "width": 1920,
+            "height": 1078
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-01-thumb.webp",
+            "width": 800,
+            "height": 449
+          },
+          "alt": {
+            "es": "Mesa de centro con sobre de piedra, vista 1",
+            "en": "Stone-top coffee table, view 1"
+          },
+          "sourceFile": "jo0331-022.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-piedra/mesa-centro-piedra-02.webp",
+          "width": 3072,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-02-1920.webp",
+            "width": 1536,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-02-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro con sobre de piedra, vista 2",
+            "en": "Stone-top coffee table, view 2"
+          },
+          "sourceFile": "jo0331-027.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-piedra/mesa-centro-piedra-03.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-03-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-03-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro con sobre de piedra, vista 3",
+            "en": "Stone-top coffee table, view 3"
+          },
+          "sourceFile": "jo0331-023.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-piedra/mesa-centro-piedra-04.webp",
+          "width": 1200,
+          "height": 1500,
+          "medium": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-04-1920.webp",
+            "width": 1200,
+            "height": 1500
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-04-thumb.webp",
+            "width": 640,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de centro con sobre de piedra, vista 4",
+            "en": "Stone-top coffee table, view 4"
+          },
+          "sourceFile": "jo0331-024.jpg"
+        },
+        {
+          "src": "/products/mesa-centro-piedra/mesa-centro-piedra-05.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-05-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-centro-piedra/mesa-centro-piedra-05-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de centro con sobre de piedra, vista 5",
+            "en": "Stone-top coffee table, view 5"
+          },
+          "sourceFile": "jo0331-026.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "consola",
+      "slug": "consola",
+      "collection": "mobiliario",
+      "category": "storage",
+      "order": 20,
+      "name": {
+        "es": "Consola",
+        "en": "Console table"
+      },
+      "description": {
+        "es": "Consola alta de madera con cajón y hueco abierto, sobre estructura de acero negro con zapatero.",
+        "en": "Tall wooden console with drawer and open cubby, on a black steel frame with lower rack."
+      },
+      "materials": {
+        "es": [
+          "Madera",
+          "Acero"
+        ],
+        "en": [
+          "Wood",
+          "Steel"
+        ]
+      },
+      "cover": "/products/consola/consola-01.webp",
+      "images": [
+        {
+          "src": "/products/consola/consola-01.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/consola/consola-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/consola/consola-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Consola, vista 1",
+            "en": "Console table, view 1"
+          },
+          "sourceFile": "jo0331-028.jpg"
+        },
+        {
+          "src": "/products/consola/consola-02.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/consola/consola-02-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/consola/consola-02-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Consola, vista 2",
+            "en": "Console table, view 2"
+          },
+          "sourceFile": "jo0331-032.jpg"
+        },
+        {
+          "src": "/products/consola/consola-03.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/consola/consola-03-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/consola/consola-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Consola, vista 3",
+            "en": "Console table, view 3"
+          },
+          "sourceFile": "jo0331-029.jpg"
+        },
+        {
+          "src": "/products/consola/consola-04.webp",
+          "width": 3840,
+          "height": 2396,
+          "medium": {
+            "src": "/products/consola/consola-04-1920.webp",
+            "width": 1920,
+            "height": 1198
+          },
+          "thumb": {
+            "src": "/products/consola/consola-04-thumb.webp",
+            "width": 800,
+            "height": 499
+          },
+          "alt": {
+            "es": "Consola, vista 4",
+            "en": "Console table, view 4"
+          },
+          "sourceFile": "jo0331-030.jpg"
+        },
+        {
+          "src": "/products/consola/consola-05.webp",
+          "width": 3840,
+          "height": 2396,
+          "medium": {
+            "src": "/products/consola/consola-05-1920.webp",
+            "width": 1920,
+            "height": 1198
+          },
+          "thumb": {
+            "src": "/products/consola/consola-05-thumb.webp",
+            "width": 800,
+            "height": 499
+          },
+          "alt": {
+            "es": "Consola, vista 5",
+            "en": "Console table, view 5"
+          },
+          "sourceFile": "jo0331-031.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mueble-bajo",
+      "slug": "mueble-bajo",
+      "collection": "mobiliario",
+      "category": "storage",
+      "order": 21,
+      "name": {
+        "es": "Mueble bajo",
+        "en": "Low cabinet"
+      },
+      "description": {
+        "es": "Mueble bajo con puertas lacadas, huecos abiertos y cajones, sobre patas de acero.",
+        "en": "Low cabinet with lacquered doors, open shelves and drawers, on steel legs."
+      },
+      "materials": {
+        "es": [
+          "Madera",
+          "Lacado",
+          "Acero"
+        ],
+        "en": [
+          "Wood",
+          "Lacquer",
+          "Steel"
+        ]
+      },
+      "cover": "/products/mueble-bajo/mueble-bajo-01.webp",
+      "images": [
+        {
+          "src": "/products/mueble-bajo/mueble-bajo-01.webp",
+          "width": 3840,
+          "height": 2562,
+          "medium": {
+            "src": "/products/mueble-bajo/mueble-bajo-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mueble-bajo/mueble-bajo-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mueble bajo, vista 1",
+            "en": "Low cabinet, view 1"
+          },
+          "sourceFile": "jo0331-034.jpg"
+        },
+        {
+          "src": "/products/mueble-bajo/mueble-bajo-02.webp",
+          "width": 3840,
+          "height": 2562,
+          "medium": {
+            "src": "/products/mueble-bajo/mueble-bajo-02-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mueble-bajo/mueble-bajo-02-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mueble bajo, vista 2",
+            "en": "Low cabinet, view 2"
+          },
+          "sourceFile": "jo0331-037.jpg"
+        },
+        {
+          "src": "/products/mueble-bajo/mueble-bajo-03.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/mueble-bajo/mueble-bajo-03-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/mueble-bajo/mueble-bajo-03-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Mueble bajo, vista 3",
+            "en": "Low cabinet, view 3"
+          },
+          "sourceFile": "jo0331-041.jpg"
+        },
+        {
+          "src": "/products/mueble-bajo/mueble-bajo-04.webp",
+          "width": 3840,
+          "height": 2562,
+          "medium": {
+            "src": "/products/mueble-bajo/mueble-bajo-04-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mueble-bajo/mueble-bajo-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mueble bajo, vista 4",
+            "en": "Low cabinet, view 4"
+          },
+          "sourceFile": "jo0331-038.jpg"
+        },
+        {
+          "src": "/products/mueble-bajo/mueble-bajo-05.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/mueble-bajo/mueble-bajo-05-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/mueble-bajo/mueble-bajo-05-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Mueble bajo, vista 5",
+            "en": "Low cabinet, view 5"
+          },
+          "sourceFile": "jo0331-042.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "comoda",
+      "slug": "comoda",
+      "collection": "mobiliario",
+      "category": "storage",
+      "order": 22,
+      "name": {
+        "es": "Cómoda",
+        "en": "Chest of drawers"
+      },
+      "description": {
+        "es": "Cómoda de nogal con cuatro cajones y hueco interior en amarillo, sobre estructura de acero.",
+        "en": "Walnut chest with four drawers and a yellow open niche, on a steel frame."
+      },
+      "materials": {
+        "es": [
+          "Nogal",
+          "Acero"
+        ],
+        "en": [
+          "Walnut",
+          "Steel"
+        ]
+      },
+      "cover": "/products/comoda/comoda-01.webp",
+      "images": [
+        {
+          "src": "/products/comoda/comoda-01.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/comoda/comoda-01-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-01-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Cómoda, vista 1",
+            "en": "Chest of drawers, view 1"
+          },
+          "sourceFile": "jo0331-043.jpg"
+        },
+        {
+          "src": "/products/comoda/comoda-02.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/comoda/comoda-02-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-02-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Cómoda, vista 2",
+            "en": "Chest of drawers, view 2"
+          },
+          "sourceFile": "jo0331-045.jpg"
+        },
+        {
+          "src": "/products/comoda/comoda-03.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/comoda/comoda-03-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-03-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Cómoda, vista 3",
+            "en": "Chest of drawers, view 3"
+          },
+          "sourceFile": "jo0331-049.jpg"
+        },
+        {
+          "src": "/products/comoda/comoda-04.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/comoda/comoda-04-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-04-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Cómoda, vista 4",
+            "en": "Chest of drawers, view 4"
+          },
+          "sourceFile": "jo0331-046.jpg"
+        },
+        {
+          "src": "/products/comoda/comoda-05.webp",
+          "width": 3840,
+          "height": 2560,
+          "medium": {
+            "src": "/products/comoda/comoda-05-1920.webp",
+            "width": 1920,
+            "height": 1280
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-05-thumb.webp",
+            "width": 800,
+            "height": 533
+          },
+          "alt": {
+            "es": "Cómoda, vista 5",
+            "en": "Chest of drawers, view 5"
+          },
+          "sourceFile": "jo0331-044.jpg"
+        },
+        {
+          "src": "/products/comoda/comoda-06.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/comoda/comoda-06-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/comoda/comoda-06-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Cómoda, vista 6",
+            "en": "Chest of drawers, view 6"
+          },
+          "sourceFile": "jo0331-048.jpg"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "mesa-patas-curvas",
+      "slug": "mesa-patas-curvas",
+      "collection": "mesas-estudio",
+      "category": "tables",
+      "order": 23,
+      "name": {
+        "es": "Mesa de patas curvas",
+        "en": "Curved-leg table"
+      },
+      "description": {
+        "es": "Mesa de roble con patas curvas que nacen del faldón en una sola pieza.",
+        "en": "Oak table with curved legs flowing from the apron in one piece."
+      },
+      "materials": {
+        "es": [
+          "Roble"
+        ],
+        "en": [
+          "Oak"
+        ]
+      },
+      "cover": "/products/mesa-patas-curvas/mesa-patas-curvas-01.webp",
+      "images": [
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-01.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 1",
+            "en": "Curved-leg table, view 1"
+          },
+          "sourceFile": "jo0361-001.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-02.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-02-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-02-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 2",
+            "en": "Curved-leg table, view 2"
+          },
+          "sourceFile": "jo0361-004.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-03.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-03-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 3",
+            "en": "Curved-leg table, view 3"
+          },
+          "sourceFile": "jo0361-006.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-04.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-04-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 4",
+            "en": "Curved-leg table, view 4"
+          },
+          "sourceFile": "jo0361-008.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-05.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-05-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-05-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 5",
+            "en": "Curved-leg table, view 5"
+          },
+          "sourceFile": "jo0361-010.jpg"
+        },
+        {
+          "src": "/products/mesa-patas-curvas/mesa-patas-curvas-06.webp",
+          "width": 2561,
+          "height": 3840,
+          "medium": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-06-1920.webp",
+            "width": 1281,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/mesa-patas-curvas/mesa-patas-curvas-06-thumb.webp",
+            "width": 534,
+            "height": 800
+          },
+          "alt": {
+            "es": "Mesa de patas curvas, vista 6",
+            "en": "Curved-leg table, view 6"
+          },
+          "sourceFile": "jo0361-017.jpg"
+        }
+      ],
+      "related": [
+        "escritorio-tablero-deslizante"
+      ]
+    },
+    {
+      "id": "escritorio-tablero-deslizante",
+      "slug": "escritorio-tablero-deslizante",
+      "collection": "mesas-estudio",
+      "category": "desks",
+      "order": 24,
+      "name": {
+        "es": "Escritorio con tablero deslizante",
+        "en": "Desk with sliding top"
+      },
+      "description": {
+        "es": "Escritorio de roble con un apoyo de marco, patas curvas y tablero que se desliza para abrir un hueco.",
+        "en": "Oak desk with one frame support, curved legs and a top that slides open to reveal storage."
+      },
+      "materials": {
+        "es": [
+          "Roble"
+        ],
+        "en": [
+          "Oak"
+        ]
+      },
+      "cover": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-01.webp",
+      "images": [
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-01.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-01-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-01-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 1",
+            "en": "Desk with sliding top, view 1"
+          },
+          "sourceFile": "jo0361-027.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-02.webp",
+          "width": 3840,
+          "height": 3840,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-02-1920.webp",
+            "width": 1920,
+            "height": 1920
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-02-thumb.webp",
+            "width": 800,
+            "height": 800
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 2",
+            "en": "Desk with sliding top, view 2"
+          },
+          "sourceFile": "jo0361-028.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-03.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-03-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-03-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 3",
+            "en": "Desk with sliding top, view 3"
+          },
+          "sourceFile": "jo0361-020.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-04.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-04-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-04-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 4",
+            "en": "Desk with sliding top, view 4"
+          },
+          "sourceFile": "jo0361-023.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-05.webp",
+          "width": 3840,
+          "height": 3072,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-05-1920.webp",
+            "width": 1920,
+            "height": 1536
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-05-thumb.webp",
+            "width": 800,
+            "height": 640
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 5",
+            "en": "Desk with sliding top, view 5"
+          },
+          "sourceFile": "jo0361-029.jpg"
+        },
+        {
+          "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-06.webp",
+          "width": 3840,
+          "height": 2561,
+          "medium": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-06-1920.webp",
+            "width": 1920,
+            "height": 1281
+          },
+          "thumb": {
+            "src": "/products/escritorio-tablero-deslizante/escritorio-tablero-deslizante-06-thumb.webp",
+            "width": 800,
+            "height": 534
+          },
+          "alt": {
+            "es": "Escritorio con tablero deslizante, vista 6",
+            "en": "Desk with sliding top, view 6"
+          },
+          "sourceFile": "jo0361-034.jpg"
+        }
+      ],
+      "related": [
+        "mesa-patas-curvas"
+      ]
     }
   ]
 }

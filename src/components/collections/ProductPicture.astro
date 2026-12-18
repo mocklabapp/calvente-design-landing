@@ -1,0 +1,18 @@
+---
+import type { ProductImage } from '@/lib/products';
+
+interface Props {
+  image: ProductImage;
+  alt: string;
+  /** Layout width hint for the browser to pick thumbnail, medium or full size. */
+  sizes: string;
+  loading?: 'lazy' | 'eager';
+}
+const { image, alt, sizes, loading = 'lazy' } = Astro.props;
+// Files are already optimized WebP in public/; the browser picks one of the three sizes.
+const srcset = [image.thumb, image.medium, image]
+  .map(({ src, width }) => `${src} ${width}w`)
+  .join(', ');
+---
+<img src={image.medium.src} srcset={srcset} sizes={sizes} width={image.width} height={image.height}
+  alt={alt} loading={loading} decoding="async" />
