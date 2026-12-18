@@ -55,6 +55,11 @@ test('the generated theme exposes semantic tokens instead of a default color pal
   assert.doesNotMatch(css, /--color-(?:red|blue|green)-\d+\s*:/);
 });
 
+test('the wordmark is the supplied SVG used as a brand-colored mask', () => {
+  assert.match(css, /mask:\s*url\([^)]*logo[^)]*\.svg\)/);
+  assert.doesNotMatch(css, /logo[^)]*\.png/);
+});
+
 test('the light #F5EFE4 canvas is the default and the dark palette applies only through the toggle', () => {
   const light = { bg: 'f5efe4', bg2: 'ece4d5', paper: 'faf6ee', tile: 'e9e2d5', fg: '8a3517', fg2: 'a4603f', ink: '2d2d23', muted: '7c7458', oak: 'b48954' };
   const dark = { bg: '1e1b16', bg2: '29251e', paper: '25211b', tile: '2e2a22', fg: 'e38c68', fg2: 'c98564', ink: 'ece4d6', muted: 'aba282', oak: 'c99b63' };
